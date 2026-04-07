@@ -1,0 +1,25 @@
+.app {
+  position: relative;
+  width: 100%;
+  min-height: 100vh;
+}
+
+/* Section spacing */
+section {
+  position: relative;
+  scroll-margin-top: 80px;
+}
+
+section:not(#hero) {
+  padding: var(--space-16) 0;
+}
+
+@media (max-width: 768px) {
+  section:not(#hero) {
+    padding: var(--space-10) 0;
+  }
+  
+  section {
+    scroll-margin-top: 60px;
+  }
+}
